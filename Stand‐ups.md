@@ -9,3 +9,15 @@ Vandaag hadden we geen stand-up omdat we gezamenlijk een project aanmaakte voor 
 **David:** gaat de animatie maken voor de deeltaak van sprint-17. Vooral met het ontwerpfase. 
 
 ## 8-12
+
+## 11-12
+
+## 13-11
+
+## 15-11
+
+## 18-11
+
+## 20-11
+
+## 22-11
