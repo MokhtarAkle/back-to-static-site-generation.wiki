@@ -7,6 +7,8 @@ Na het opzetten van het project hebben wij gelijk gekeken wat de DoD waren voor 
 
 Wij zijn daarna begonnen met het maken van de team canvas. Ook hebben hebben wij de code conventies in een apart bestand aangemaakt. Zodat wij allemaal de zelfde structuur hanteren. En hebben wij verder een collaboration conventies bestand aangemaakt voor algemene afspraken zoals de standups die wij elke maandag woensdag en vrijdag doen.
 
+Hierbij een link naar onze team canvas: https://miro.com/app/board/uXjVNMqkvNg=/
+
 
 
 
