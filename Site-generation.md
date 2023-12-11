@@ -26,11 +26,11 @@ Nadelen:
 
 **Voordelen**
 
-Server hoeft minder te genereren: _De server hoeft geen HTML te generen omdat dat op de client wordt gedaan_
+ - Server hoeft minder te genereren: _De server hoeft geen HTML te generen omdat dat op de client wordt gedaan_
 
-Goede performance: _Als er geen data ingeladen hoeft te worden, zorgt het renderen op de client voor goede performance_
+ - Goede performance: _Als er geen data ingeladen hoeft te worden, zorgt het renderen op de client voor goede performance_
 
-Schaalbaarheid: _Omdat het meeste op de client wordt gerenderd, focust de server zich op gegevens en hoeft die minder aandacht te besteden aan het generen van HTML_
+ - Schaalbaarheid: _Omdat het meeste op de client wordt gerenderd, focust de server zich op gegevens en hoeft die minder aandacht te besteden aan het generen van HTML_
 
 
 ## SSG Static Site Generation
