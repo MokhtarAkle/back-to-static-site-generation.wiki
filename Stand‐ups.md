@@ -8,6 +8,8 @@ Vandaag hadden we geen stand-up omdat we gezamenlijk een project aanmaakte voor 
 
 **David:** gaat de animatie maken voor de deeltaak van sprint-17. Vooral met het ontwerpfase. 
 
+**Mohamed:** gaat de readme maken voor het project en de menu knop issue van sprint-17
+
 ## 8-12
 
 ## 11-12
