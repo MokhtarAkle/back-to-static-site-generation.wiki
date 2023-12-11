@@ -16,13 +16,18 @@ Nadelen:
 ## Client-side-rendering 
 >Ryan
 
--Nadelen
+- Nadelen
 Laadtijd 
+
 SEO-problemen 
+
 Toegankelijkheid (Lage internetsnelheid gebruikers) 
 
-+Voordelen 
++ Voordelen 
 Server hoeft minder te genereren 
+
 Makkelijk live zetten
+
 Goede performance 
+
 Schaalbaarheid 
