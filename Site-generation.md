@@ -1,6 +1,7 @@
 # Analyseren
 
 ## SSR Server Side Rendering
+>Mohamed 
 
 Voordelen:
 
