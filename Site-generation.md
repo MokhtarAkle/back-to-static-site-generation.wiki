@@ -18,25 +18,19 @@ Nadelen:
 
 **Nadelen**
 
-Laadtijd
- - Javascript bestanden en frameworks moeten eerst gedownload worden, dit kan zorgen voor een langere laadtijd
+ - Laadtijd: _Javascript bestanden en frameworks moeten eerst gedownload worden, dit kan zorgen voor een langere laadtijd_
 
-SEO-problemen
- - Er kunnen problemen zijn om de pagina correct in te delen, omdat JS eerst geladen moet worden
+ - SEO-problemen: _Er kunnen problemen zijn om de pagina correct in te delen, omdat JS eerst geladen moet worden_
 
-Toegankelijkheid (Lage internetsnelheid gebruikers)
- - Gezien alles op de client wordt gerenderd, kan het lang duren voordat een pagina wordt geladen door bijvoorbeeld een lage internetsnelheid van de gebruiker
+ - Toegankelijkheid (Lage internetsnelheid gebruikers): _Gezien alles op de client wordt gerenderd, kan het lang duren voordat een pagina wordt geladen door bijvoorbeeld een lage internetsnelheid van de gebruiker_
 
 **Voordelen**
 
-Server hoeft minder te genereren
- - De server hoeft geen HTML te generen omdat dat op de client wordt gedaan
+Server hoeft minder te genereren: _De server hoeft geen HTML te generen omdat dat op de client wordt gedaan_
 
-Goede performance
- - Als er geen data ingeladen hoeft te worden, zorgt het renderen op de client voor goede performance
+Goede performance: _Als er geen data ingeladen hoeft te worden, zorgt het renderen op de client voor goede performance_
 
-Schaalbaarheid
- - Omdat het meeste op de client wordt gerenderd, focust de server zich op gegevens en hoeft die minder aandacht te besteden aan het generen van HTML
+Schaalbaarheid: _Omdat het meeste op de client wordt gerenderd, focust de server zich op gegevens en hoeft die minder aandacht te besteden aan het generen van HTML_
 
 
 ## SSG Static Site Generation
