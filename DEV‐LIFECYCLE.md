@@ -2,6 +2,14 @@
 
 
 # Ontwerpen
+>Mohamed
+
+Ik heb voor het maken van de SDG's op de wens pagina's een breakdown schets gemaakt. Deze ziet er zo uit:
+
+<img width="458" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/943415ca-0125-4ad5-8a29-a7a3a0b8689a">
+
+De data wordt straks opgehaald uit Hygraph en de rij wordt maximaal 4 svg's breed. Als het scherm kleiner wordt dan worden het rijen van 2.
+
 # Bouwen
 >Mohamed
 
