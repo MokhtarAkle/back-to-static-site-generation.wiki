@@ -22,11 +22,46 @@ Vandaag hadden we geen stand-up omdat we gezamenlijk een project aanmaakte voor 
 **Mohamed:** 
 
 ## 13-11
+**Moktar:** 
+
+**Rayan:** 
+
+**David:** 
+
+**Mohamed:** 
 
 ## 15-11
+**Moktar:** 
+
+**Rayan:** 
+
+**David:** 
+
+**Mohamed:** 
 
 ## 18-11
+**Moktar:** 
+
+**Rayan:** 
+
+**David:** 
+
+**Mohamed:** 
 
 ## 20-11
+**Moktar:** 
+
+**Rayan:** 
+
+**David:** 
+
+**Mohamed:** 
 
 ## 22-11
+**Moktar:** 
+
+**Rayan:** 
+
+**David:** 
+
+**Mohamed:** 
