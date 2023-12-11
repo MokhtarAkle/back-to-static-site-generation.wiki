@@ -59,6 +59,10 @@ SG zorgt voor snellere bouwtijden door alleen de inhoud bij te werken die sinds 
 **Nadelen:**
 Hoewel ISG de bouwtijden voor het wijzigen van code kan versnellen, kan het ook de bouwtijden verlengen als er veel soorten verschillende dynamische inhoud zijn die moeten worden bijgewerkt.
 
+# Conclusie 
+
+Wij kiezen client side rendering omdat we statische site generatie willen gebruiken voor de betere performance en het makkelijkere hosten waar mogelijk. We hebben voor de website weinig componenten die gebruik maken van real time data vandaar dat dat een goede optie is. Wel willen wij waar real time data nodig is server side rendering gebruiken.
+
 ### Huidige performance 
 
 ![image](https://github.com/MokhtarAkle/back-to-static-site-generation/assets/45001009/32181b24-fe98-433b-9ea6-ea93166f6404)
