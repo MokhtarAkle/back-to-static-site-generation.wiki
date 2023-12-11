@@ -31,3 +31,12 @@ Makkelijk live zetten
 Goede performance 
 
 Schaalbaarheid 
+
+## ISR Incremental Static Generation
+>David
+
+Voordelen: 
+SG zorgt voor snellere bouwtijden door alleen de inhoud bij te werken die sinds de laatste build is gewijzigd. Dit kan vooral handig zijn voor sites met een grote inhoud die regelmatig veranderen.
+
+Nadelen: 
+Hoewel ISG de bouwtijden voor het wijzigen van code kan versnellen, kan het ook de bouwtijden verlengen als er veel soorten verschillende dynamische inhoud zijn die moeten worden bijgewerkt.
