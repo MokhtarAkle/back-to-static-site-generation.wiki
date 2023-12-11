@@ -32,6 +32,23 @@ Goede performance
 
 Schaalbaarheid 
 
+## SSG Static Site Generation
+>Mokhtar
+
+### Voordelen
+
+- Performance, Statische site generatie zorgt ervoor dat pagina's van tevoren geladen zijn ipv het moment dat de gebruiker er om vraagt.
+Dit zorgt ervoor dat deze pagina's over het algemeen sneller laden.
+
+- Hosten, Vanwege de lichte laad is het goedkoper en makkelijker om te hosten. Ook is het simpeler vanwege minder integratie en opties zoals Github Pages.
+
+- SEO, Vanwege de aanpasbaarheid en vrijheid van SSG is het makkelijk om SEO helpende componenten te gebruiken om een hogere SEO te krijgen.
+
+### Nadelen
+
+- Build time, Vanwege de manier van renderen moet een pagina opnieuw gebouwd worden als er nieuwe content word toegevoegd, dit betekent
+dat je geen realtime updates kan maken en je gebruikers vaak moeten wachten om nieuwe content te zien.
+
 ## ISR Incremental Static Generation
 >David
 
