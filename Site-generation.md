@@ -14,23 +14,32 @@ Nadelen:
 - Traagheid tussen pagina's: Door de toegenomen belasting van de server kan de reactietijd tussen pagina's in traag worden, wat de algehele gebruikerservaring kan beïnvloeden.
 
 ## Client-side-rendering 
->Ryan
+> Rayan 
 
-- Nadelen
-Laadtijd 
+**Nadelen**
 
-SEO-problemen 
+Laadtijd
+> Javascript bestanden en frameworks moeten eerst gedownload worden, dit kan zorgen voor een langere laadtijd
 
-Toegankelijkheid (Lage internetsnelheid gebruikers) 
+ 
+SEO-problemen
+> Er kunnen problemen zijn om de pagina correct in te delen, omdat JS eerst geladen moet worden
 
-+ Voordelen 
-Server hoeft minder te genereren 
+ 
+Toegankelijkheid (Lage internetsnelheid gebruikers)
+> Gezien alles op de client wordt gerenderd, kan het lang duren voordat een pagina wordt geladen door bijvoorbeeld een lage internetsnelheid van de gebruiker
 
-Makkelijk live zetten
++Voordelen 
 
-Goede performance 
+Server hoeft minder te genereren
+> De server hoeft geen HTML te generen omdat dat op de client wordt gedaan
+ 
+Goede performance
+> Als er geen data ingeladen hoeft te worden, zorgt het renderen op de client voor goede performance
+ 
+Schaalbaarheid
+> Omdat het meeste op de client wordt gerenderd, focust de server zich op gegevens en hoeft die minder aandacht te besteden aan het generen van HTML
 
-Schaalbaarheid 
 
 ## SSG Static Site Generation
 >Mokhtar
