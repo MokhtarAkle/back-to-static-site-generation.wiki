@@ -1,5 +1,11 @@
 # Analyseren
 
+Wij hebben een team canvas aangemaakt
+
+Ook hebben hebben wij de code conventies in een apart bestand aangemaakt. Zodat wij allemaal de zelfde structuur hanteren. 
+
+
+
 
 # Ontwerpen
 >Mohamed
