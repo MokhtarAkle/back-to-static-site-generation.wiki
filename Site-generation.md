@@ -11,7 +11,7 @@ Voordelen:
 Nadelen:
 
 - Serverbelasting: De server wordt zwaarder belast omdat deze elke aanvraag moet afhandelen door de pagina te genereren. Hierdoor kan je vertraging krijgen in de pagina laad prestaties.
-- Traagheid tussen pagina's: Door de toegenomen belasting van de server kan de reactietijd tussen pagina's in traag worden, wat de algehele gebruikerservaring kan beïnvloeden.
+- Traagheid tussen pagina's: Door de toegenomen belasting van de server kan de reactietijd tussen pagina's in traag worden, dus de gebruikservaring is dan wel wat minder.
 
 ## Client-side-rendering 
 > Rayan 
