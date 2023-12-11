@@ -57,3 +57,5 @@ SG zorgt voor snellere bouwtijden door alleen de inhoud bij te werken die sinds 
 
 **Nadelen:**
 Hoewel ISG de bouwtijden voor het wijzigen van code kan versnellen, kan het ook de bouwtijden verlengen als er veel soorten verschillende dynamische inhoud zijn die moeten worden bijgewerkt.
+
+
