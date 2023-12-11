@@ -1,8 +1,11 @@
 # Analyseren
 
-Wij hebben een team canvas aangemaakt
+Na het opzetten van het project hebben wij gelijk gekeken wat de DoD waren voor deze sprint:
 
-Ook hebben hebben wij de code conventies in een apart bestand aangemaakt. Zodat wij allemaal de zelfde structuur hanteren. 
+<img width="1063" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/2ca69625-3dca-423e-9680-a88730f59393">
+
+
+Wij zijn daarna begonnen met het maken van de team canvas. Ook hebben hebben wij de code conventies in een apart bestand aangemaakt. Zodat wij allemaal de zelfde structuur hanteren. En hebben wij verder een collaboration conventies bestand aangemaakt voor algemene afspraken zoals de standups die wij elke maandag woensdag en vrijdag doen.
 
 
 
