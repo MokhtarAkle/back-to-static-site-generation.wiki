@@ -42,6 +42,42 @@ Ik heb de menu knop aangepast zodat je een X ziet wanneer de menu open is en het
 			{/if}
 ```
 
+Ook heb ik de sdg's uit de hygraph cms opgehaald. Hier zie je hoe ik de query heb aangepast zodat ik de images meekrijg:
+
+```js
+let query = gql`
+		query getWish($id: ID!) {
+			wish(where: { id: $id }) {
+				id
+				heading
+				description
+				date
+				label
+				image {
+					url
+					image {
+						url
+					}
+				}
+			}
+			statusUpdates {
+				date
+				comment {
+					text
+				}
+				uid
+				id
+			}
+		}
+	`;
+```
+
+En met deze regel haal ik de image op:
+
+```html
+<img src={data.wish.image.image.url} />
+```
+
 
 # Integreren
 # Testen
