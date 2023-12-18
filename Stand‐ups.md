@@ -14,16 +14,16 @@ Vandaag hadden we geen stand-up omdat we gezamenlijk een project aanmaakte voor 
 
 ## 11-12
 
-## 13-11
+## 13-12
 
 
-## 15-11
+## 15-12
 
 
-## 18-11
+## 18-12
+Vandaag hebben wij weer een stand-up gedaan. Per persoon zijn wij nagegaan wat hun van plan zijn om te doen de komende 2 dagen (tot de volgende stand-up). Hieruit kwam dat iedereen zich gaat focussen op de creative coding deeltaak en hiervoor inspiratie gaat zoeken. Verder wordt er wel gekeken of iets van deze inspiratie gebruikt kan worden voor de website van de opdrachtgever. 
+
+## 20-12
 
 
-## 20-11
-
-
-## 22-11
+## 22-12
