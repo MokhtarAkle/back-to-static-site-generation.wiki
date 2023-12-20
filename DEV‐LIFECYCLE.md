@@ -21,6 +21,11 @@ Ik heb voor het maken van de SDG's op de wens pagina's een breakdown schets gema
 
 De data wordt straks opgehaald uit Hygraph en de rij wordt maximaal 4 svg's breed. Als het scherm kleiner wordt dan worden het rijen van 2.
 
+Ik en David hebben een schets gemaakt voor de filter en sorteer functie:
+
+<img width="342" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/da9ca56b-6613-4910-84b8-b59df43e7e4e">
+
+
 # Bouwen
 >Mohamed
 
