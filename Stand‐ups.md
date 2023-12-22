@@ -11,14 +11,16 @@ Vandaag hadden we geen stand-up omdat we gezamenlijk een project aanmaakte voor 
 **Mohamed:** Gaat de readme maken voor het project en de menu knop issue van sprint-17.
 
 ## 8-12
+Wij hebben gewerkt aan de website en de read me en de analyse fase van de wiki van het project. Ook heeft ieder gewerkt aan de animatie voor de creative coding deeltaak.
 
 ## 11-12
+Vandaag willen wij werken aan de creative coding opdracht omdat deze gecheckpoint kan worden deze week. We merken dat er niet veel tijd is om aan onze groepsproject te werken. 
 
 ## 13-12
 
 
 ## 15-12
-Vandaag hebben we ook weer een standup gedaan en gekeken waar iedereen mee bezig was. Vrijwel iedereen was nog bezig met de creative coding opdracht. Ook is Mohamed bezig geweest met het ophalen van data uit hygraph voor de sdg's.
+Vandaag hebben we ook weer een standup gedaan en gekeken waar iedereen mee bezig was. Vrijwel iedereen was nog bezig met de creative coding opdracht. Ook is Mohamed bezig geweest met het ophalen van data uit hygraph voor de sdg's van strandeiland.
 
 
 ## 18-12
