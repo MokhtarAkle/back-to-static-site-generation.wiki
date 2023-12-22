@@ -23,10 +23,10 @@ Dit ging als volgt:
 ## --mokhtar--
 
 ### positief
-- Altijd op tijd aanwezig 
+- Altijd op tijd aanwezig en proactief
 
 ### negatief
--
+- Vraag om hulp aan teammates wanneer nodig
 
 # Feedback voor Mokhtar
 ## --Mohamed-- 
@@ -76,7 +76,7 @@ Dit ging als volgt:
 - kan goed dingen ontwerpen in Figma
 
 ### negatief
-- 
+- Meer moeite stoppen in schetsen
 
 # Feedback voor Mohamed
 ## --Rayan--
@@ -101,4 +101,4 @@ Dit ging als volgt:
 - leergierig probeert ook altijd op ideeën te komen
 
 ### negatief
--
+- Probeer alles dat je gebruikt te begrijpen
