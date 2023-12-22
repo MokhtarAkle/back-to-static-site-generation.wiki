@@ -5,7 +5,7 @@ Dit ging als volgt:
 
 ## Feedback voor David
 mo: 
-+ Houd iedereen op de hoogte van onze afspraken
+(+) Houd iedereen op de hoogte van onze afspraken
 - Iets meer ontwerpen
 
 rayan: 
