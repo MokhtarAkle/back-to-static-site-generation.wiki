@@ -4,7 +4,7 @@ Dit ging als volgt:
 
 
 # Feedback voor David
-## Mohamed: 
+## --Mohamed-- 
 
  ### positief
 - Houd iedereen op de hoogte van onze afspraken
@@ -12,7 +12,7 @@ Dit ging als volgt:
 ### negatief
 - Iets meer ontwerpen
 
-## Rayan: 
+## --Rayan--
 
 ### positief
 - Zorgt ervoor dat zijn taken op tijd af zijn. 
@@ -20,7 +20,7 @@ Dit ging als volgt:
 ### negatief
 - Meer om hulp vragen
 
-## mokhtar: 
+## --mokhtar--
 
 ### positief
 - Altijd op tijd aanwezig 
@@ -29,7 +29,7 @@ Dit ging als volgt:
 -
 
 # Feedback voor Mokhtar
-## Mohamed: 
+## --Mohamed-- 
 
 ### positief
 - helpt graag andere
@@ -37,7 +37,7 @@ Dit ging als volgt:
 ### negatief
 - probeer vaker op tijd te komen
 
-## rayan:
+## --rayan--
 
 ### positief
 - schiet snel te hulp wanneer nodig
@@ -45,7 +45,7 @@ Dit ging als volgt:
 ### negatief
 - vaker aanwezig zijn
 
-## David:
+## --David--
 
 ### positief
 - legt graag uit hoe dingen werken
@@ -54,7 +54,7 @@ Dit ging als volgt:
 -
 
 # Feedback voor Rayan
-## Mohamed:
+## --Mohamed--
 
 ### positief
 - Neemt vaak verantwoording voor bepaalde taken en is leergierig
@@ -62,7 +62,7 @@ Dit ging als volgt:
 ### negatief
 - Is altijd aanwezig maar gaat soms vroeg weg
 
-## David:
+## --David--
 
 ### positief
 - Kan goed schetsen 
@@ -70,7 +70,7 @@ Dit ging als volgt:
 ### negatief
 - Probeer soms iets langer te blijven
 
-## mokhtar:
+## --Mokhtar--
 
 ### positief
 - kan goed dingen ontwerpen in Figma
@@ -79,7 +79,7 @@ Dit ging als volgt:
 - 
 
 # Feedback voor Mohamed
-## Rayan:
+## --Rayan--
 
 ### positief
 - kan goed heel lang achter elkaar aan zijn taken werken
@@ -87,7 +87,7 @@ Dit ging als volgt:
 ### negatief
 - vraagt te snel om hulp
 
-## David:
+## --David--
 
 ### positief
 - stelt soms voor om stand-ups of een kampvuur sessie te houden.
@@ -95,7 +95,7 @@ Dit ging als volgt:
 ### negatief
 - soms te veel met een deeltaak bezig wanneer wij met een leertaak bezig zijn
 
-## Mokhtar:
+## --Mokhtar--
 
 ### positief
 - leergierig probeert ook altijd op ideeën te komen
