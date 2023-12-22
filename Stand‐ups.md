@@ -24,6 +24,13 @@ Vandaag hadden we geen stand-up omdat we gezamenlijk een project aanmaakte voor 
 Vandaag hebben wij weer een stand-up gedaan. Per persoon zijn wij nagegaan wat hun van plan zijn om te doen de komende 2 dagen (tot de volgende stand-up). Hieruit kwam dat iedereen zich gaat focussen op de creative coding deeltaak en hiervoor inspiratie gaat zoeken. Verder wordt er wel gekeken of iets van deze inspiratie gebruikt kan worden voor de website van de opdrachtgever. 
 
 ## 20-12
+Vandaag hebben wij bij onze stand-up gebruik gemaakt van de filter functie van de github board:
+
+<img width="1431" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/e107a4d4-4922-4f9c-a161-356424e93833">
+
+Zo hebben wij kunnen kijken en indelen wat de prioriteiten op het moment zijn op gebied van analyseren, ontwerpen, bouwen, testen.
+
+We zijn van plan om tijdens/ na de vakantie vol aan deze taken te gaan werken doordat we deze week nog bezig zijn met de creative coding opdracht
 
 
 ## 22-12
