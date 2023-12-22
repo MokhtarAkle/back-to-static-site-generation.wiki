@@ -37,49 +37,62 @@ Dit ging als volgt:
 ### negatief
 - probeer vaker op tijd te komen
 
-rayan:
+## rayan:
 
-(+) schiet snel te hulp wanneer nodig
+### positief
+- schiet snel te hulp wanneer nodig
 
-(-) vaker aanwezig zijn
+### negatief
+- vaker aanwezig zijn
 
-David:
+## David:
 
-(+) legt graag uit hoe dingen werken
+### positief
+- legt graag uit hoe dingen werken
 
-(-)
+### negatief
+-
 
 # Feedback voor Rayan
- Mo:
+## Mohamed:
 
-(+) Neemt vaak verantwoording voor bepaalde taken en is leergierig
+### positief
+- Neemt vaak verantwoording voor bepaalde taken en is leergierig
 
-(-) Is altijd aanwezig maar gaat soms vroeg weg
+### negatief
+- Is altijd aanwezig maar gaat soms vroeg weg
 
-David:
+## David:
 
-(+) Kan goed schetsen 
+### positief
+- Kan goed schetsen 
 
-(-) Probeer soms iets langer te blijven
+### negatief
+- Probeer soms iets langer te blijven
 
-mokhtar:
+## mokhtar:
 
-(+) kan goed dingen ontwerpen in Figma
+### positief
+- kan goed dingen ontwerpen in Figma
 
-(-) 
+### negatief
+- 
 
 # Feedback voor Mohamed
-Rayan:
+## Rayan:
 
-(+) kan goed heel lang achter elkaar aan zijn taken werken
+### positief
+- kan goed heel lang achter elkaar aan zijn taken werken
 
-(-) vraagt te snel om hulp
+### negatief
+- vraagt te snel om hulp
 
-David:
+## David:
 
-(+) stelt soms voor om stand-ups of een kampvuur sessie te houden.
+### positief
+- stelt soms voor om stand-ups of een kampvuur sessie te houden.
 
-(-) soms te veel met een deeltaak bezig wanneer wij met een leertaak bezig zijn
+- soms te veel met een deeltaak bezig wanneer wij met een leertaak bezig zijn
 
 Mokhtar:
 
