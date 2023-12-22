@@ -18,6 +18,7 @@ Vandaag hadden we geen stand-up omdat we gezamenlijk een project aanmaakte voor 
 
 
 ## 15-12
+Vandaag hebben we ook weer een standup gedaan en gekeken waar iedereen mee bezig was. Vrijwel iedereen was nog bezig met de creative coding opdracht. Ook is Mohamed bezig geweest met het ophalen van data uit hygraph voor de sdg's.
 
 
 ## 18-12
