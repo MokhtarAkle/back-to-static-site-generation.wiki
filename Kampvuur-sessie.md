@@ -3,30 +3,39 @@ Dit ging als volgt:
 
 
 
-## Feedback voor David
-mo: 
+# Feedback voor David
+## Mohamed: 
 
-(+) Houd iedereen op de hoogte van onze afspraken
+ ### positief
+- Houd iedereen op de hoogte van onze afspraken
 
-(-) Iets meer ontwerpen
+### negatief
+- Iets meer ontwerpen
 
-rayan: 
+## Rayan: 
 
-(+) Zorgt ervoor dat zijn taken op tijd af zijn. 
-(-) Meer om hulp vragen
+### positief
+- Zorgt ervoor dat zijn taken op tijd af zijn. 
 
-mokhtar: 
+### negatief
+- Meer om hulp vragen
 
-(+) Altijd op tijd aanwezig 
+## mokhtar: 
 
-(-) 
+### positief
+- Altijd op tijd aanwezig 
 
-## Mokhtar
-mo: 
+### negatief
+-
 
-(+) helpt graag andere
+# Feedback voor Mokhtar
+## Mohamed: 
 
-(-) probeer vaker op tijd te komen
+### positief
+- helpt graag andere
+
+### negatief
+- probeer vaker op tijd te komen
 
 rayan:
 
@@ -40,7 +49,7 @@ David:
 
 (-)
 
-## Rayan 
+# Feedback voor Rayan
  Mo:
 
 (+) Neemt vaak verantwoording voor bepaalde taken en is leergierig
@@ -59,7 +68,7 @@ mokhtar:
 
 (-) 
 
-## Mohamed
+# Feedback voor Mohamed
 Rayan:
 
 (+) kan goed heel lang achter elkaar aan zijn taken werken
