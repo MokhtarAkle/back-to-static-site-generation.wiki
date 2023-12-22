@@ -18,6 +18,7 @@ Vandaag willen wij werken aan de creative coding opdracht omdat deze gecheckpoin
 
 ## 13-12
 
+Vandaag hebben wij alleen via discord call een soort stand-up kunnen doen doordat 2 personen niet aanwezig konden zijn.
 
 ## 15-12
 Vandaag hebben we ook weer een standup gedaan en gekeken waar iedereen mee bezig was. Vrijwel iedereen was nog bezig met de creative coding opdracht. Ook is Mohamed bezig geweest met het ophalen van data uit hygraph voor de sdg's van strandeiland.
