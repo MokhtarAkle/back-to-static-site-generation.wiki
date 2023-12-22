@@ -92,10 +92,13 @@ Dit ging als volgt:
 ### positief
 - stelt soms voor om stand-ups of een kampvuur sessie te houden.
 
+### negatief
 - soms te veel met een deeltaak bezig wanneer wij met een leertaak bezig zijn
 
-Mokhtar:
+## Mokhtar:
 
-(+) leergierig probeert ook altijd op ideeën te komen
+### positief
+- leergierig probeert ook altijd op ideeën te komen
 
-(-) 
+### negatief
+-
