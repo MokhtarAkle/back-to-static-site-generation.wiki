@@ -1,3 +1,3 @@
-DONDERDAG 21/12
+## DONDERDAG 21/12
 
 ![image](https://github.com/MokhtarAkle/back-to-static-site-generation/assets/112856021/45e8dbd9-342e-4a4c-a0d9-c155168ba9a3)
