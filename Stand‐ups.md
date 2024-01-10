@@ -38,3 +38,14 @@ We zijn van plan om tijdens/ na de vakantie vol aan deze taken te gaan werken do
 
 
 ## 22-12
+
+
+## 10-1
+
+koop: het uitdenken hoe de sorteer functie en filter functie moet maken. 
+
+bereid voor de code/design review maak instructie in de taak van de protestbord zodra de taak in de review kolom is geplaatst. 
+
+
+
+
