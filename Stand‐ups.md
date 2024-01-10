@@ -42,6 +42,8 @@ We zijn van plan om tijdens/ na de vakantie vol aan deze taken te gaan werken do
 
 ## 10-1
 
+We vertelde vandaag aan elkaar waar iedereen momenteel aan werkt en wat iedereen gaat doen zodra ze klaar zijn met hun taak. Zo weet iedereen een beetje wie wat doet en waneer iemand bijschiet bij een taak waar iemand al aan werkt.
+
 koop: het uitdenken hoe de sorteer functie en filter functie moet maken. 
 
 bereid voor de code/design review maak instructie in de taak van de protestbord zodra de taak in de review kolom is geplaatst. 
