@@ -9,11 +9,6 @@ Wij zijn daarna begonnen met het maken van de team canvas. Ook hebben hebben wij
 
 Hierbij een link naar onze team canvas: https://miro.com/app/board/uXjVNMqkvNg=/
 
-### De 3 rollen bevestiging keuze
-
-Wees specifiek en informeer gebruikers over de gevolgen van hun actie. Vraag niet Weet u zeker dat u dit wilt doen? Leg in plaats daarvan uit wat dit is, in gebruikersgerichte termen die gemakkelijk te begrijpen zijn en het waarschijnlijk maken dat de gebruiker een fout herkent.
-
-
 # Ontwerpen
 >Mohamed
 
