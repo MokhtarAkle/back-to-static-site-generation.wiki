@@ -7,6 +7,8 @@ Voordelen:
 
 - Snelheid: De laadtijd voor gebruikers is snel omdat de pagina al op de server wordt gegenereerd voordat deze naar de gebruiker wordt verzonden.
 - SEO-vriendelijk: Deze methode is gunstig voor zoekmachineoptimalisatie (SEO) omdat zoekmachines de inhoud gemakkelijker kunnen lezen.
+- Websites met grote hoeveelheden inhoud, zoals blogs, nieuwssites en e-commerceplatforms, kunnen profiteren van SSR. Door inhoud op de server weer te geven, kunt u de hoeveelheid JavaScript die aan de clientzijde moet worden uitgevoerd, verminderen, wat resulteert in snellere laadtijden en een responsievere gebruikersinterface.
+***
 
 Nadelen:
 
