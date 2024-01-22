@@ -5,14 +5,14 @@
 * rollen toevoegen / kiesbaar
 * 1 antwoord per reactie
 * design volgens best-practice (instagram design)
-
+  
 * tooltips voor sdg's
 * sdg's kleiner dan huidig, groter dan happylocals.nl
 * hover op desktop, tap tooltip op mobiel
-
+  
 * sdg balk op de pagina, default uitgeklapt
 * kalender bij filter menu
-
+  
 * Laat render methode over aan ons, wilt graag verschil tussen methodes zien
 
 
