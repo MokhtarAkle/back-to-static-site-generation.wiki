@@ -4,6 +4,7 @@
 * bijlage kunnen toevoegen
 * rollen toevoegen / kiesbaar
 * 1 antwoord per reactie
+* design volgens best-practice (instagram design)
 
 * tooltips voor sdg's
 * sdg's kleiner dan huidig, groter dan happylocals.nl
