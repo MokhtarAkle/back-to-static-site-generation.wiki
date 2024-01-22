@@ -16,8 +16,6 @@ Ik heb voor het maken van de SDG's op de wens pagina's een breakdown schets gema
 
 <img width="458" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/943415ca-0125-4ad5-8a29-a7a3a0b8689a">
 
-<img width="383" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/79d80f13-aa00-43cd-8f75-031deec80e27">
-
 De data wordt straks opgehaald uit Hygraph en de rij wordt maximaal 4 svg's breed. Als het scherm kleiner wordt dan worden het rijen van 2.
 
 ### filter & sorteer functie
@@ -27,6 +25,7 @@ Mohamed en David hebben een schets gemaakt voor de filter en sorteer functie. Me
 
 <img width="342" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/da9ca56b-6613-4910-84b8-b59df43e7e4e">
 
+<img width="383" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/79d80f13-aa00-43cd-8f75-031deec80e27">
 
 # Bouwen
 >Mohamed
