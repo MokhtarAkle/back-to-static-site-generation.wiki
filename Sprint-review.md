@@ -13,5 +13,7 @@
 * sdg balk op de pagina, default uitgeklapt
 * kalender bij filter menu
 
+* Laat render methode over aan ons, wilt graag verschil tussen methodes zien
+
 
 ![image](https://github.com/MokhtarAkle/back-to-static-site-generation/assets/112856021/45e8dbd9-342e-4a4c-a0d9-c155168ba9a3)
