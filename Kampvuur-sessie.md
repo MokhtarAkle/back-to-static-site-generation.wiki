@@ -102,3 +102,7 @@ Dit ging als volgt:
 
 ### negatief
 - Probeer alles dat je gebruikt te begrijpen
+
+# Uitkomst sessie
+
+Na de feedback te ontvangen van elkaar, zijn we hier allemaal individueel mee verder gegaan om een betere samenwerking te creëren. Dit betekent dat we specifiek probeerde onze negatieve acties te verbeteren en onze positieve acties te blijven doen. Omdat we deze sprint elke dag een stand up zijn gaan houden, hebben we tijdens deze stand ups onze status besproken rondom het project, de samenwerking en dus onze persoonlijke verbeteringen rondom de feedback. Ook heeft de kampvuursessie duidelijk gemaakt dat we elkaar goed kende als teammates en onszelf kennen als teammates aangezien niemand verrast was met de feedback en zelf al bezig was met denken aan verbeteringen.
