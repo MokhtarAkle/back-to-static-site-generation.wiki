@@ -65,7 +65,7 @@ Hoewel ISG de bouwtijden voor het wijzigen van code kan versnellen, kan het ook 
 
 # Conclusie 
 
-Wij kiezen client side rendering omdat we statische site generatie willen gebruiken voor de betere performance en het makkelijkere hosten waar mogelijk. We hebben voor de website weinig componenten die gebruik maken van real time data vandaar dat dat een goede optie is. Wel willen wij waar real time data nodig is server side rendering gebruiken.
+Na alle opties af te wegen hebben wij ervoor gekozen om server side rendering te gebruiken. Wij hebben hiervoor gekozen omdat de huidige hallo strandeiland site een overheid website is voor bewoners van ijburg en dus een grote variatie aan gebruikers serveert. Dit betekent dat het feit dat de pagina op de server wordt gehost, helpt met mensen met oudere of minder krachtige apparaten. Verder maakt de site gebruikt van veel functies die realtime updates moeten kunnen weergeven zoals de rollen, reacties, status en wensen. 
 
 ### Huidige performance 
 
